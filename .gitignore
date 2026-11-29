@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+data/
+IMG/
+driving_log.csv
+.venv/
+venv/
